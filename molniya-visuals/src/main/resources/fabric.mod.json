@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "molniya-visuals",
+  "version": "${version}",
+  "name": "Molniya Visuals",
+  "description": "Клиентский визуальный мод: HUD, PvP-эффекты и удобства. Тема Snowy Blue.",
+  "authors": ["Molniya"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.molniya.visuals.MolniyaVisualsClient"]
+  },
+  "mixins": ["molniya-visuals.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
